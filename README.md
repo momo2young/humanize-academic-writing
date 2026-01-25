@@ -360,10 +360,10 @@ If you use this skill in your research or find it helpful, please consider citin
 
 ```bibtex
 @software{humanize_academic_writing,
-  author = {[Your Name]},
+  author = {Yang, Shiqi},
   title = {Humanize Academic Writing: A Cursor Skill for Social Scientists},
-  year = {2026},
-  url = {https://github.com/yourusername/humanize-academic-writing}
+  year = {2025},
+  url = {https://github.com/momo2young/humanize-academic-writing}
 }
 ```
 
