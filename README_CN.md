@@ -1,8 +1,12 @@
 # 🎓 Humanize Academic Writing - 学术写作人性化工具
 
-一个专为社科学者设计的 Cursor AI 技能，帮助将 AI 生成的学术文本转化为自然、人性化的学术写作。
+[🇬🇧 English](README.md) | [🇨🇳 中文](README_CN.md)
+
+一个专为社科学者设计的 Cursor AI 技能，帮助将 AI 生成的**英文**学术文本转化为自然、人性化的学术写作。
 
 **特别适合：** 非英语母语的社科研究者（社会学、人类学、政治学、教育学、心理学）
+
+> **📝 说明**：本工具帮助改进AI生成的**英文**学术文本。中文文档用中文讲解原则和策略，但所有改写示例保持英文，因为目标是帮助非英语母语者撰写自然的英文学术论文。
 
 ---
 
@@ -120,12 +124,19 @@ humanize-academic-writing/
 
 ## 📚 文档
 
+### 中文文档
+- **[快速开始指南](QUICKSTART_CN.md)** - 5分钟快速上手
+- **[改写原则详解](docs/rewriting-principles_CN.md)** - 10种详细改写策略
+- **[完整改写示例](docs/examples_CN.md)** - 8+个前后对比示例
+- **[学科特定指导](docs/social-science-patterns_CN.md)** - 5个社科学科的写作规范
+
+### 英文文档
 - **[README.md](README.md)** - 完整项目文档（英文）
-- **[QUICKSTART.md](QUICKSTART.md)** - 快速入门指南
-- **[SKILL.md](SKILL.md)** - Cursor 技能文件
-- **[docs/rewriting-principles.md](docs/rewriting-principles.md)** - 详细改写原则
-- **[docs/examples.md](docs/examples.md)** - 完整示例
-- **[docs/social-science-patterns.md](docs/social-science-patterns.md)** - 学科指导
+- **[QUICKSTART.md](QUICKSTART.md)** - Quick start guide
+- **[SKILL.md](SKILL.md)** - Cursor skill file
+- **[docs/rewriting-principles.md](docs/rewriting-principles.md)** - Detailed principles
+- **[docs/examples.md](docs/examples.md)** - Complete examples
+- **[docs/social-science-patterns.md](docs/social-science-patterns.md)** - Discipline guidance
 
 ---
 
