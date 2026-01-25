@@ -57,7 +57,7 @@ python scripts/text_analyzer.py your_draft.txt
 - **Explains:** What makes text sound AI-generated vs. human-written
 
 ### 🎓 Target Audience
-- Social science researchers (sociology, anthropology, political science, education, psychology)
+- Social science researchers (sociology, anthropology, political science, education, psychology, communication study)
 - Non-native English speakers
 - Anyone using AI to draft papers based on their own research
 
