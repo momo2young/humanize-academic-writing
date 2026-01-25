@@ -405,8 +405,8 @@ If you use this skill in your research or find it helpful, please consider citin
 
 Questions? Suggestions? Open an issue on GitHub or reach out:
 
-- GitHub Issues: [github.com/yourusername/humanize-academic-writing/issues](https://github.com/yourusername/humanize-academic-writing/issues)
-- Email: your.email@example.com
+- GitHub Issues: [github.com/momo2young/humanize-academic-writing/issues](https://github.com/momo2young/humanize-academic-writing/issues)
+- Email: pgallerymoon@gmail.com
 
 ---
 

@@ -180,7 +180,7 @@ MIT License - 自由使用、修改和分发
 ## 📧 联系方式
 
 - **GitHub Issues**: 报告问题或请求功能
-- **邮箱**: [你的邮箱]
+- **邮箱**: pgallerymoon@gmail.com
 
 ---
 
