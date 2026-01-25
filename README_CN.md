@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
 
-一个专为社科学者设计的 Cursor AI 技能，帮助将 AI 生成的**英文**学术文本转化为自然、人性化的学术写作。
+一个专为社科学者设计的 AI 技能（支持 Cursor 和 Claude Code），帮助将 AI 生成的**英文**学术文本转化为自然、人性化的学术写作。
 
 **特别适合：** 非英语母语的社科研究者（社会学、人类学、政治学、教育学、心理学）
 
@@ -27,6 +27,15 @@ xcopy humanize-academic-writing %USERPROFILE%\.cursor\skills\ /E /I
 cp -r humanize-academic-writing ~/.cursor/skills/
 ```
 
+**安装为 Claude Code 技能：**
+```bash
+# 复制到 Claude Code 技能目录（Windows）
+xcopy humanize-academic-writing %USERPROFILE%\.claude\skills\ /E /I
+
+# 或者 macOS/Linux
+cp -r humanize-academic-writing ~/.claude/skills/
+```
+
 **直接使用脚本：**
 ```bash
 # 检测 AI 模式
@@ -36,10 +45,11 @@ python scripts/ai_detector.py your_draft.txt --detailed
 python scripts/text_analyzer.py your_draft.txt
 ```
 
-**在 Cursor IDE 中使用：**
-1. 安装后重启 Cursor
+**在 Cursor 或 Claude Code 中使用：**
+1. 安装后重启
 2. 选中你的 AI 生成文本
 3. 问 AI：*"帮我人性化这段学术写作"*
+4. 或直接调用：`/humanize-academic-writing`
 
 ---
 
@@ -105,7 +115,7 @@ python scripts/text_analyzer.py your_draft.txt
 ### English Documentation
 - **[README.md](README.md)** - Full project documentation (English)
 - **[QUICKSTART.md](QUICKSTART.md)** - Quick start guide
-- **[SKILL.md](SKILL.md)** - Core Cursor skill file
+- **[SKILL.md](SKILL.md)** - 核心技能文件（Cursor 和 Claude Code 通用）
 - **[FAQ.md](FAQ.md)** - Frequently asked questions
 - **[docs/rewriting-principles.md](docs/rewriting-principles.md)** - Detailed principles
 - **[docs/examples.md](docs/examples.md)** - Complete examples
@@ -159,7 +169,7 @@ MIT License - 可自由使用、修改和分发。详见 [LICENSE](LICENSE)
 ```bibtex
 @software{humanize_academic_writing,
   author = {MomoYOUNG},
-  title = {Humanize Academic Writing: A Cursor Skill for Social Scientists},
+  title = {Humanize Academic Writing: An AI Skill for Social Scientists},
   year = {2025},
   url = {https://github.com/momo2young/humanize-academic-writing}
 }

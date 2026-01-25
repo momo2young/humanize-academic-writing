@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
 
-A Cursor AI skill for transforming AI-generated academic text into natural, human-like scholarly writing—specifically designed for social science researchers and non-native English speakers.
+An AI skill for Cursor and Claude Code that transforms AI-generated academic text into natural, human-like scholarly writing—specifically designed for social science researchers and non-native English speakers.
 
 ---
 
@@ -23,6 +23,15 @@ xcopy humanize-academic-writing %USERPROFILE%\.cursor\skills\ /E /I
 cp -r humanize-academic-writing ~/.cursor/skills/
 ```
 
+**Install as Claude Code Skill:**
+```bash
+# Copy to Claude Code skills directory (Windows)
+xcopy humanize-academic-writing %USERPROFILE%\.claude\skills\ /E /I
+
+# Or for macOS/Linux
+cp -r humanize-academic-writing ~/.claude/skills/
+```
+
 **Use the scripts directly:**
 ```bash
 # Detect AI patterns
@@ -32,10 +41,11 @@ python scripts/ai_detector.py your_draft.txt --detailed
 python scripts/text_analyzer.py your_draft.txt
 ```
 
-**In Cursor IDE:**
-1. Restart Cursor after installation
+**In Cursor IDE or Claude Code:**
+1. Restart after installation
 2. Select your AI-generated text
 3. Ask: *"Can you help humanize this academic writing?"*
+4. Or invoke directly: `/humanize-academic-writing`
 
 ---
 
@@ -93,7 +103,7 @@ python scripts/text_analyzer.py your_draft.txt
 
 ### English
 - **[QUICKSTART.md](QUICKSTART.md)** - 5-minute getting started guide
-- **[SKILL.md](SKILL.md)** - Core Cursor skill file
+- **[SKILL.md](SKILL.md)** - Core skill file (works with both Cursor and Claude Code)
 - **[FAQ.md](FAQ.md)** - Frequently asked questions
 - **[docs/rewriting-principles.md](docs/rewriting-principles.md)** - 10 detailed rewriting strategies
 - **[docs/examples.md](docs/examples.md)** - 8+ complete before/after examples
@@ -155,7 +165,7 @@ If you use this skill in your research or find it helpful, please consider citin
 ```bibtex
 @software{humanize_academic_writing,
   author = {MomoYOUNG},
-  title = {Humanize Academic Writing: A Cursor Skill for Social Scientists},
+  title = {Humanize Academic Writing: An AI Skill for Social Scientists},
   year = {2025},
   url = {https://github.com/momo2young/humanize-academic-writing}
 }
