@@ -1,6 +1,11 @@
 ---
 name: humanize-academic-writing
-description: Transform AI-generated academic text into natural, human-like scholarly writing for social sciences. Detects AI patterns (repetitive structures, abstract language, mechanical flow) and rewrites with authentic academic voice. Use when revising AI-drafted papers, improving writing naturalness, reducing AI detection markers, or when user mentions humanizing text, academic writing quality, or social science writing for non-native English speakers.
+description: >-
+  This skill should be used when the user asks to "humanize this text", "make this sound more
+  natural", "reduce AI detection", "de-AI this paper", "improve academic writing flow",
+  "rewrite naturally", or mentions AI-generated text revision, academic writing naturalness,
+  reducing mechanical patterns, or improving scholarly voice for social sciences and non-native
+  English writing.
 ---
 
 # Humanize Academic Writing for Social Sciences
